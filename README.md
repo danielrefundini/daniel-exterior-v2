@@ -15,7 +15,7 @@ npm run check      # typecheck + lint
 | Homepage text, links, photos, section order, homepage SEO title and description | `src/content.json` |
 | Service pages and the Montgomery County page (text, titles, descriptions) | `src/site/pages.ts` |
 | Privacy policy | `src/app/privacy/page.tsx` |
-| Email, Instagram, licenses, site address, social image | `src/site/config.ts` |
+| Email, Instagram, site address, social image | `src/site/config.ts` |
 | Structured data (JSON-LD) | `src/site/schema.tsx` |
 | Photos | put the file in `public/images/` and use `/images/<file>` |
 | Look and layout of a section | `src/site/SiteRenderer.tsx`, `src/site/site.css`, `src/site/site-blocks.css`, `src/site/pages.css` |

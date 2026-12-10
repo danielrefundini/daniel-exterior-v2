@@ -5,7 +5,7 @@ import { pageMetadata } from "@/site/seo";
 // DRAFT LEGAL WORDING: Daniel must review and approve this page before it is treated as final.
 // It describes only what the site actually does today. Update it if the form, the tools or analytics change.
 const DRAFT = true;
-const UPDATED = "November 27, 2026";
+const UPDATED = "December 9, 2026";
 
 export const metadata = pageMetadata({
   path: "/privacy",
@@ -21,7 +21,7 @@ export default function PrivacyRoute() {
       <p className="s-muted">Last updated {UPDATED}</p>
 
       <p>
-        This website, danielrefundini.com, is run by {SITE.person}, {SITE.jobTitle} at {SITE.company.name}, under the name {SITE.name}. This page explains what
+        This website, danielrefundini.com, is run by {SITE.person}, {SITE.jobTitle}, under the name {SITE.name}. This page explains what
         information the site collects, how it is used, and how to contact Daniel about it.
       </p>
 
@@ -37,13 +37,13 @@ export default function PrivacyRoute() {
       <h2 className="s-h2">How we use it</h2>
       <p>
         We use your information to respond to your request, arrange an exterior inspection or a call, and prepare your estimate. By checking the consent box on the form,
-        you agree that Daniel Refundini or {SITE.company.name} may call, text or email you about your request. Consent isn’t required to buy. Sending the form does not by
+        you agree that Daniel Refundini or {SITE.name} may call, text or email you about your request. Consent isn’t required to buy. Sending the form does not by
         itself book an appointment; your appointment is confirmed only after we connect and agree on a time.
       </p>
 
       <h2 className="s-h2">Who receives it</h2>
       <ul>
-        <li>Daniel Refundini, and {SITE.company.name}, the company that handles your project.</li>
+        <li>Daniel Refundini ({SITE.name}), who handles your project.</li>
         <li>The tools that deliver the form to Daniel: a customer relationship management system that stores the request, and Formspree, which sends it to Daniel by email.</li>
         <li>Geoapify, which suggests matching addresses while you type the property address.</li>
         <li>Vercel, which hosts this website and keeps standard technical logs.</li>
