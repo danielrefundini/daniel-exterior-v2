@@ -8,10 +8,8 @@ export const SITE = {
   name: "Daniel Exteriors",
   person: "Daniel Refundini",
   jobTitle: "Remodeling Consultant",
-  company: { name: "Presidential Exteriors", url: "https://presidentialexteriors.com/" },
   email: "danielrefundini.exteriors@gmail.com",
   instagram: "https://www.instagram.com/daniel.exteriors/",
-  licenses: ["MD Home Improvement #133021", "VA Class A #2705158030"],
   /** 1200 x 630 social card (public/og/daniel-exteriors-og.png). */
   ogImage: { url: "/og/daniel-exteriors-og.png", width: 1200, height: 630, alt: "Daniel Exteriors: windows, roofing, siding and doors in the DMV" },
   locale: "en_US",

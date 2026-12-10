@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BadgeCheck, MapPin, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, MapPin } from "lucide-react";
 import data from "@/content.json";
 import { SITE } from "./config";
 import { LiveShell } from "./LiveShell";
@@ -163,29 +163,6 @@ export function ServicePageView({ service: s }: { service: ServicePage }) {
           </section>
         )}
 
-        {s.credentials && s.credentials.length > 0 && (
-          <section className="s-section">
-            <div className="s-container s-narrow">
-              <h2 className="s-h2">Credentials you can check</h2>
-              <ul className="p-creds">
-                {s.credentials.map((c) => (
-                  <li key={c.name}>
-                    <ShieldCheck size={20} />
-                    <div>
-                      <h3 className="s-h3">{c.name}</h3>
-                      <p className="s-muted">{c.text}</p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-              <p className="s-fine">
-                Certifications held by Presidential Exteriors.{" "}
-                <a href="https://presidentialexteriors.com/about-us/certifications/" target="_blank" rel="noreferrer">Verify them on the company site ↗</a>
-              </p>
-            </div>
-          </section>
-        )}
-
         <NextSteps />
         <ServiceLinks slugs={s.related} title="Related services" />
         <section className="s-section p-area-link">
@@ -224,12 +201,8 @@ export function MontgomeryPageView() {
             </div>
             <figure className="p-hero-figure">
               <div className="p-hero-photo">
-                <Image src={m.project.image.src} alt={m.project.image.alt} fill priority sizes="(max-width: 900px) 100vw, 540px" />
+                <Image src={m.image.src} alt={m.image.alt} fill priority sizes="(max-width: 900px) 100vw, 540px" />
               </div>
-              <figcaption className="s-fine">
-                <MapPin size={13} /> {m.project.location}: {m.project.text}{" "}
-                <a href={m.project.href} target="_blank" rel="noreferrer">View project ↗</a>
-              </figcaption>
             </figure>
           </div>
         </section>
@@ -248,7 +221,7 @@ export function MontgomeryPageView() {
           <div className="s-container">
             <div className="s-heading s-center">
               <p className="s-eyebrow">How I work with homeowners</p>
-              <h2 className="s-h2">Personal guidance, with an established team behind it</h2>
+              <h2 className="s-h2">Personal guidance at every step</h2>
             </div>
             <ul className="p-options">
               {m.approach.map((a) => (
@@ -258,14 +231,6 @@ export function MontgomeryPageView() {
                 </li>
               ))}
             </ul>
-            <p className="p-note">
-              {m.directories.map((d, i) => (
-                <span key={d.href}>
-                  {i > 0 && " · "}
-                  <a href={d.href} target="_blank" rel="noreferrer">{d.label} ↗</a>
-                </span>
-              ))}
-            </p>
           </div>
         </section>
 

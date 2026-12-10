@@ -444,7 +444,7 @@ export function Estimator({ formspree, forwardTo }: { formspree?: string; forwar
             <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" value={gotcha} onChange={(e) => setGotcha(e.target.value)} style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
             <label className="d-consent">
               <input type="checkbox" checked={contact.consent} onChange={(e) => setContact({ ...contact, consent: e.target.checked })} />
-              <span>I agree that Daniel Refundini or Presidential Exteriors may call or text me about this request. Consent isn’t required to buy.</span>
+              <span>I agree that Daniel Refundini or Daniel Exteriors may call or text me about this request. Consent isn’t required to buy.</span>
             </label>
           </div>
           {error && <p className="d-form-error" role="alert">{error}</p>}

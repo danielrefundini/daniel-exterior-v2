@@ -31,27 +31,24 @@ export type ServicePage = {
   help: string[];
   optionsTitle?: string;
   options?: { name: string; text: string }[];
-  credentials?: { name: string; text: string }[];
   /** Where the main button goes: the home estimator, preselected when the estimator covers this service. */
   estimateHref: string;
   ctaLabel: string;
   related: ServiceSlug[];
 };
 
-const PROJECT_PHOTOS = {
+const PHOTOS = {
   roof: {
-    src: "/images/roof.webp",
-    alt: "Aerial view of a synthetic cedar shake roof in Gaithersburg, MD",
-    width: 1280,
-    height: 959,
-    caption: "Brava synthetic cedar shake roof replacement in Gaithersburg, Maryland. Project photography © Presidential Exteriors.",
+    src: "https://images.unsplash.com/photo-1710139323182-69622cad5c3b?auto=format&fit=crop&w=1600&q=80",
+    alt: "Homes with new architectural shingle roofs",
+    width: 1600,
+    height: 1067,
   },
   siding: {
-    src: "/images/siding.webp",
-    alt: "New siding on a home in Columbia, MD",
-    width: 1200,
-    height: 675,
-    caption: "A whole-home exterior refresh in Columbia, Maryland: siding, windows, a sliding door, gutters and trim. Project photography © Presidential Exteriors.",
+    src: "https://images.unsplash.com/photo-1584738766473-61c083514bf4?auto=format&fit=crop&w=1600&q=80",
+    alt: "Shingle-sided home with a covered porch",
+    width: 1600,
+    height: 1067,
   },
 };
 
@@ -93,11 +90,6 @@ export const SERVICES: ServicePage[] = [
       { name: "ProVia premium windows", text: "The top glass package, interior wood looks and custom shapes." },
       { name: "Bay and bow windows", text: "Ask about bay or bow windows if you’re replacing a larger opening that projects out from the wall." },
     ],
-    credentials: [
-      { name: "Vytex Certified", text: "The installation team is certified by the window manufacturer." },
-      { name: "AAMA-trained installers", text: "Installers trained and certified through the American Architectural Manufacturers Association." },
-      { name: "NFRC-certified products", text: "Every window and door offered is rated for energy performance by the National Fenestration Rating Council." },
-    ],
     estimateHref: "/#estimate-windows",
     ctaLabel: "Request a free window estimate",
     related: ["doors", "siding", "attic-insulation"],
@@ -114,7 +106,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Roof replacement in the DMV, starting with a clear inspection",
     intro:
       "Missing shingles, a stain on the ceiling, or a roof that’s simply getting older can leave you unsure what to do next. A free inspection helps you understand the roof’s condition before you choose a next step, and I’ll walk you through what the findings mean.",
-    image: PROJECT_PHOTOS.roof,
+    image: PHOTOS.roof,
     noticingTitle: "What homeowners usually notice first",
     noticing: [
       "Missing or damaged shingles",
@@ -131,12 +123,7 @@ export const SERVICES: ServicePage[] = [
     options: [
       { name: "GAF Timberline HDZ", text: "A full GAF roof system, with ventilation included." },
       { name: "GAF Timberline UHDZ", text: "A thicker, more dimensional shingle." },
-      { name: "Brava synthetic cedar shake", text: "A premium shake look. The Gaithersburg roof pictured on this page used Brava synthetic cedar shake." },
-    ],
-    credentials: [
-      { name: "GAF Master Elite®", text: "Fewer than 2% of roofers qualify. Authorizes the Golden Pledge™ warranty, GAF’s most comprehensive coverage." },
-      { name: "GAF President’s Club", text: "The highest honor GAF gives its Master Elite contractors, for quality, professionalism and customer satisfaction." },
-      { name: "GAF CARE training", text: "The team completes GAF’s CARE training every year to stay current on products and installation methods." },
+      { name: "Brava synthetic cedar shake", text: "A premium shake look." },
     ],
     estimateHref: "/#estimate-roofing",
     ctaLabel: "Request a free roof inspection",
@@ -154,7 +141,7 @@ export const SERVICES: ServicePage[] = [
     h1: "New siding in the DMV, compared side by side",
     intro:
       "Worn siding, repeated maintenance, or a style you’ve outgrown are all good reasons to explore new siding. I’ll help you compare materials, appearance, upkeep and budget, so you can choose the option that fits your home and the way you live in it.",
-    image: PROJECT_PHOTOS.siding,
+    image: PHOTOS.siding,
     noticingTitle: "What homeowners usually notice first",
     noticing: [
       "Siding that looks faded, cracked, warped or loose",
@@ -172,11 +159,6 @@ export const SERVICES: ServicePage[] = [
       { name: "Mastic vinyl siding", text: "Low maintenance, with a wide color range." },
       { name: "Mastic insulated vinyl siding", text: "Added insulation and straighter-looking walls." },
       { name: "James Hardie fiber cement", text: "Fiber cement siding with the look of wood." },
-    ],
-    credentials: [
-      { name: "James Hardie Elite Preferred", text: "James Hardie’s highest contractor tier, awarded to fewer than 2% of contractors." },
-      { name: "Mastic Elite Pro", text: "The highest designation from Ply Gem, the #1 maker of vinyl siding in North America." },
-      { name: "PEPA Certified", text: "Certified and trained to install vinyl siding that looks great and performs for years." },
     ],
     estimateHref: "/#estimate-siding",
     ctaLabel: "Request a free siding estimate",
@@ -218,10 +200,6 @@ export const SERVICES: ServicePage[] = [
       { name: "ProVia fiberglass entry doors", text: "A wood-grain look without the rot." },
       { name: "ProVia patio doors", text: "Sliding or hinged patio doors." },
     ],
-    credentials: [
-      { name: "AAMA-trained installers", text: "Installers trained and certified through the American Architectural Manufacturers Association." },
-      { name: "NFRC-certified products", text: "Every window and door offered is rated for energy performance by the National Fenestration Rating Council." },
-    ],
     estimateHref: "/#estimate-doors",
     ctaLabel: "Request a free door estimate",
     related: ["windows", "siding", "decks"],
@@ -248,7 +226,6 @@ export const SERVICES: ServicePage[] = [
     helpTitle: "How I help you plan new gutters",
     help: [
       "Gutters are often part of a larger project, like a new roof or new siding, and it helps to plan them together. We’ll look at the layout of your gutters and downspouts and talk about whether guards make sense for your home.",
-      "A recent whole-home project in Columbia, Maryland included new gutters along with siding, windows, a sliding door and trim.",
     ],
     optionsTitle: "Gutter options we compare",
     options: [
@@ -344,20 +321,10 @@ export const MONTGOMERY = {
     },
     {
       title: "Know who’s behind the work.",
-      text: "Your project is through Presidential Exteriors, which holds the manufacturer credentials shown on this site. You can look the company up in the GAF and James Hardie contractor directories.",
+      text: "Ask who will install your project. We’ll discuss the installation team and how your project will be handled before you commit.",
     },
   ],
-  directories: [
-    { label: "GAF contractor directory", href: "https://www.gaf.com/en-us/roofing-contractors/residential/usa/md/rockville/presidential-exteriors-1108926" },
-    { label: "James Hardie contractor directory", href: "https://www.jameshardie.com/find-a-contractor/results/presidential-exteriors-rockville/" },
-  ],
-  project: {
-    image: PROJECT_PHOTOS.roof,
-    location: "Gaithersburg, Maryland",
-    title: "A new roof, beautifully considered.",
-    text: "Brava synthetic cedar shake roof replacement.",
-    href: "https://presidentialexteriors.com/premium-roof-replacement-gaithersburg-brava-synthetic-cedar-shake/",
-  },
+  image: PHOTOS.roof,
 };
 
 /** Shared "what happens next" steps. Same wording as the homepage steps, plus the note from the homepage FAQ. */
